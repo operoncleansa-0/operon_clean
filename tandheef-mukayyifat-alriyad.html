@@ -805,6 +805,19 @@
   @media (prefers-reduced-motion:reduce){
     .wa-float::before{animation:none;display:none;}
   }
+
+  /* mobile services dropdown */
+  nav.main-nav li.svc-mobile{display:none;}
+  nav.main-nav li.svc-mobile summary{cursor:pointer;font-weight:500;font-size:0.98rem;color:var(--text-main);list-style:none;padding:4px 0;}
+  nav.main-nav li.svc-mobile summary::-webkit-details-marker{display:none;}
+  nav.main-nav li.svc-mobile summary::after{content:' ▾';}
+  nav.main-nav li.svc-mobile details[open] summary::after{content:' ▴';}
+  nav.main-nav li.svc-mobile ul{display:flex;flex-direction:column;gap:14px;padding:14px 14px 4px 0;}
+  @media (max-width:768px){
+    nav.main-nav li.svc-desktop{display:none;}
+    nav.main-nav li.svc-mobile{display:block;}
+    nav.main-nav{max-height:80vh;overflow-y:auto;}
+  }
 </style>
 <!-- TikTok Pixel Code Start -->
 <script>
@@ -889,7 +902,8 @@ snaptr('track', 'PAGE_VIEW');
     <nav class="main-nav">
       <ul>
         <li><a href="./">الرئيسية</a></li>
-        <li><a href="./#services">خدماتنا</a></li>
+        <li class="svc-desktop"><a href="./#services">خدماتنا</a></li>
+        <li class="svc-mobile"><details><summary>خدماتنا</summary><ul><li><a href="tandheef-mukayyifat-alriyad.html">تنظيف المكيفات</a></li><li><a href="tandheef-sajad-kanab-alriyad.html">تنظيف السجاد والكنب</a></li><li><a href="tandheef-filal-shuqaq-alriyad.html">تنظيف الفلل والشقق</a></li><li><a href="tandheef-khazanat-alriyad.html">تنظيف الخزانات</a></li><li><a href="tandheef-sharikat-munshaat-alriyad.html">تنظيف الشركات والمنشآت</a></li><li><a href="tandheef-masajed-alriyad.html">تنظيف المساجد</a></li><li><a href="tandheef-baad-alhareeq-alriyad.html">تنظيف بعد الحريق</a></li><li><a href="tandheef-wajehat-alriyad.html">تنظيف الواجهات</a></li><li><a href="tandheef-matabikh-alriyad.html">تنظيف المطابخ</a></li><li><a href="tandheef-satair-alriyad.html">تنظيف الستائر</a></li><li><a href="tandheef-shaliyat-alriyad.html">تنظيف الشاليهات والاستراحات</a></li></ul></details></li>
         <li><a href="./#about">من نحن</a></li>
         <li><a href="blog/index.html">المدونة</a></li>
         <li><a href="#faq">الأسئلة الشائعة</a></li>
