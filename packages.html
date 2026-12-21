@@ -734,6 +734,19 @@
     nav.main-nav li.svc-mobile{display:block;}
     nav.main-nav{max-height:80vh;overflow-y:auto;}
   }
+
+.pk-tabs{display:none;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 26px;}
+.pk-js .pk-tabs{display:flex;}
+.pk-tab{font-family:inherit;font-weight:700;font-size:1rem;padding:12px 22px;min-height:46px;border-radius:999px;border:2px solid var(--primary);background:#fff;color:var(--primary);cursor:pointer;}
+.pk-tab[aria-selected="true"]{background:var(--primary);color:#fff;}
+.pk-sub{text-align:center;margin-top:22px;color:var(--text-muted);font-size:.95rem;}
+.pk-more{margin-top:26px;text-align:center;}
+.pk-more h3{margin-bottom:12px;}
+.pk-more-links{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
+.pk-more-links a{padding:10px 18px;border-radius:999px;background:#fff;border:1px solid #d9e3ea;font-weight:600;color:var(--primary);}
+.pk-card.pk-hl{outline:4px solid var(--secondary);outline-offset:4px;transition:outline-color .4s;}
+[data-tab][hidden]{display:none !important;}
+@media(max-width:767px){.wa-float{display:none !important;}}
 </style>
 <!-- TikTok Pixel Code Start -->
 <script>
@@ -873,9 +886,9 @@ snaptr('track', 'PAGE_VIEW');
   <div class="container">
     <div class="breadcrumb"><a href="./">الرئيسية</a> / الباقات</div>
     <h1>باقات تنظيف جاهزة في الرياض</h1>
-    <p class="lead">اختر الباقة اللي تناسب بيتك، وسعرها واضح من البداية. فريق متخصص ومواد عضوية آمنة وضمان 48 ساعة.</p>
+    <p class="lead">اختر الباقة اللي تناسب بيتك، وسعرها واضح من البداية. فريق متخصص ومواد آمنة وضمان 48 ساعة.</p>
     <div class="hero-actions">
-      <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> استفسر عبر الواتساب</a>
+      <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D9%84%D9%8A." target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> استفسر عبر الواتساب</a>
     </div>
   </div>
 </section>
@@ -884,83 +897,89 @@ snaptr('track', 'PAGE_VIEW');
 <section>
   <div class="container">
     <div class="section-head"><h2>اختر باقتك</h2><p>الأسعار بالريال السعودي. السعر والموعد يتأكدان قبل التنفيذ.</p></div>
+    <div class="pk-tabs" role="tablist" aria-label="تصنيف الباقات">
+      <button type="button" role="tab" class="pk-tab" data-go="home" aria-selected="true">بيتك المسكون</button>
+      <button type="button" role="tab" class="pk-tab" data-go="new" aria-selected="false">بيت جديد بعد التشطيب</button>
+      <button type="button" role="tab" class="pk-tab" data-go="extra" aria-selected="false">خدمات إضافية</button>
+    </div>
     <div class="pk-grid">
-<article class="pk-card reveal">
+<article class="pk-card reveal" id="pkg-salah" data-pkg="salah" data-tab="home" data-name="صالتك جاهزة" data-price="369" data-from="0">
   <div class="pk-media"><img src="images/pk-salah.webp" alt="صالتك جاهزة - OPERON CLEAN الرياض" loading="lazy" width="720" height="261"></div>
   <div class="pk-body">
     <h3>صالتك جاهزة</h3>
     <div class="pk-price"><b>369</b><span class="pk-cur">ريال</span></div>
     <ul class="pk-list"><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>كنب حتى 7 أشخاص</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>سجاد حتى 12 م²</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ستارة واحدة حتى 2×2 م</span></li></ul>
     <p class="pk-note">السعر والموعد يتأكدان قبل التنفيذ.</p>
-    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%B5%D8%A7%D9%84%D8%AA%D9%83%20%D8%AC%D8%A7%D9%87%D8%B2%D8%A9" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> احجز هذي الباقة</a>
+    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%B5%D8%A7%D9%84%D8%AA%D9%83%20%D8%AC%D8%A7%D9%87%D8%B2%D8%A9" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> تحقق من الموعد</a>
   </div>
 </article>
-<article class="pk-card reveal">
+<article class="pk-card reveal" id="pkg-majlis" data-pkg="majlis" data-tab="home" data-name="مجلس جاهز للضيوف" data-price="489" data-from="0">
   <div class="pk-media"><img src="images/pk-majlis.webp" alt="مجلس جاهز للضيوف - OPERON CLEAN الرياض" loading="lazy" width="720" height="261"></div>
   <div class="pk-body">
     <h3>مجلس جاهز للضيوف</h3>
     <div class="pk-price"><b>489</b><span class="pk-cur">ريال</span></div>
     <ul class="pk-list"><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>كنب حتى 15 شخصاً</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>سجاد أو موكيت حتى 16 م²</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ستارتان متوسطتان</span></li></ul>
     <p class="pk-note">الجلسة العربية والخامات الخاصة خارج الباقة وتُسعّر قبل التنفيذ.</p>
-    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%85%D8%AC%D9%84%D8%B3%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%B6%D9%8A%D9%88%D9%81" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> احجز هذي الباقة</a>
+    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%85%D8%AC%D9%84%D8%B3%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%B6%D9%8A%D9%88%D9%81" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> تحقق من الموعد</a>
   </div>
 </article>
-<article class="pk-card reveal">
+<article class="pk-card reveal" id="pkg-kitchen" data-pkg="kitchen" data-tab="home" data-name="مطبخ وسفرة رمضان جاهزين" data-price="529" data-from="0">
   <div class="pk-media"><img src="images/pk-kitchen.webp" alt="مطبخ وسفرة رمضان جاهزين - OPERON CLEAN الرياض" loading="lazy" width="720" height="261"></div>
   <div class="pk-body">
     <h3>مطبخ وسفرة رمضان جاهزين</h3>
     <div class="pk-price"><b>529</b><span class="pk-cur">ريال</span></div>
     <ul class="pk-list"><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>مطبخ بخزائن حتى 5 أمتار طولية</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>الأسطح والحوض والأرضية وواجهات الخزائن</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>داخل الخزائن التي يفرغها العميل</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>مراوح الشفط</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>طاولة طعام حتى 12 كرسي</span></li></ul>
     <p class="pk-note">الأجهزة من الداخل وترتيب الأغراض والدهون الشديدة خارج الباقة.</p>
-    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%85%D8%B7%D8%A8%D8%AE%20%D9%88%D8%B3%D9%81%D8%B1%D8%A9%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D9%86" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> احجز هذي الباقة</a>
+    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%85%D8%B7%D8%A8%D8%AE%20%D9%88%D8%B3%D9%81%D8%B1%D8%A9%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D9%86" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> تحقق من الموعد</a>
   </div>
 </article>
-<article class="pk-card reveal">
+<article class="pk-card reveal" id="pkg-tanks" data-pkg="tanks" data-tab="home" data-name="تنظيف الخزانات" data-price="620" data-from="0">
   <div class="pk-media"><div class="pk-ph"><svg viewBox="0 0 64 64" width="84" height="84"><path d="M32 6C32 6 12 28 12 41a20 20 0 0 0 40 0C52 28 32 6 32 6z" fill="rgba(255,255,255,.9)"/></svg></div></div>
   <div class="pk-body">
     <h3>تنظيف الخزانات</h3>
     <div class="pk-price"><b>620</b><span class="pk-cur">ريال</span></div>
     <ul class="pk-list"><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تنظيف وتعقيم الخزان الأرضي</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تنظيف وتعقيم الخزان العلوي</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>حتى 5 م³ لكل خزان</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تقرير بالصور قبل وبعد</span></li></ul>
     <p class="pk-note">الزيادة عن السعة المحددة تُسعّر بعد المعاينة.</p>
-    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> احجز هذي الباقة</a>
+    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> تحقق من الموعد</a>
   </div>
 </article>
-<article class="pk-card reveal">
+<article class="pk-card reveal" id="pkg-apt-finish" data-pkg="apt-finish" data-tab="new" data-name="شقتك جاهزة للسكن بعد التشطيب" data-price="899" data-from="1">
   <div class="pk-media"><img src="images/pk-apartment.webp" alt="شقتك جاهزة للسكن بعد التشطيب - OPERON CLEAN الرياض" loading="lazy" width="720" height="261"></div>
   <div class="pk-body">
     <h3>شقتك جاهزة للسكن بعد التشطيب</h3>
     <div class="pk-price"><span class="pk-pre">يبدأ من</span><b>899</b><span class="pk-cur">ريال</span></div>
     <ul class="pk-list"><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>شقة فارغة حتى 150 م²</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>3 غرف وصالة ومطبخ وحمامان</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>إزالة الغبار وتنظيف الأرضيات والأبواب والزجاج</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>معالجة آثار التشطيب الخفيفة</span></li></ul>
     <p class="pk-note">المساحات الإضافية وحالة التشطيب تخضع للتقييم. بعد انتهاء المقاولين وإزالة المخلفات الكبيرة. الأنقاض والإسمنت المتصلب والواجهات الخارجية خارج النطاق.</p>
-    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%B4%D9%82%D8%AA%D9%83%20%D8%AC%D8%A7%D9%87%D8%B2%D8%A9%20%D9%84%D9%84%D8%B3%D9%83%D9%86%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> احجز هذي الباقة</a>
+    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%B4%D9%82%D8%AA%D9%83%20%D8%AC%D8%A7%D9%87%D8%B2%D8%A9%20%D9%84%D9%84%D8%B3%D9%83%D9%86%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> اطلب عرضًا</a>
   </div>
 </article>
-<article class="pk-card reveal">
+<article class="pk-card reveal" id="pkg-villa-finish" data-pkg="villa-finish" data-tab="new" data-name="فلتك جاهزة للسكن بعد التشطيب" data-price="1250" data-from="1">
   <div class="pk-media"><img src="images/pk-villa-ready.webp" alt="فلتك جاهزة للسكن بعد التشطيب - OPERON CLEAN الرياض" loading="lazy" width="720" height="261"></div>
   <div class="pk-body">
     <h3>فلتك جاهزة للسكن بعد التشطيب</h3>
     <div class="pk-price"><span class="pk-pre">يبدأ من</span><b>1,250</b><span class="pk-cur">ريال</span></div>
     <ul class="pk-list"><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تنظيف تأهيلي لفيلا بمساحة 200 م²</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>إزالة الغبار وآثار التشطيب الخفيفة والتلميع</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>الأرضيات والأبواب والزجاج الداخلي</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>المطابخ والخزائن ودورات المياه</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>التسليم جاهزة للسكن</span></li></ul>
     <p class="pk-note">المساحات الإضافية وحالة التشطيب تخضع للتقييم.</p>
-    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%81%D9%84%D8%AA%D9%83%20%D8%AC%D8%A7%D9%87%D8%B2%D8%A9%20%D9%84%D9%84%D8%B3%D9%83%D9%86%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> احجز هذي الباقة</a>
+    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%81%D9%84%D8%AA%D9%83%20%D8%AC%D8%A7%D9%87%D8%B2%D8%A9%20%D9%84%D9%84%D8%B3%D9%83%D9%86%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> اطلب عرضًا</a>
   </div>
 </article>
-<article class="pk-card reveal">
+<article class="pk-card reveal" id="pkg-villa-full" data-pkg="villa-full" data-tab="home" data-name="الفلة المتكاملة" data-price="2390" data-from="1">
   <div class="pk-media"><img src="images/pk-villa-full.webp" alt="الفلة المتكاملة - OPERON CLEAN الرياض" loading="lazy" width="720" height="261"></div>
   <div class="pk-body">
     <h3>الفلة المتكاملة</h3>
     <div class="pk-price"><span class="pk-pre">يبدأ من</span><b>2,390</b><span class="pk-cur">ريال</span></div>
     <ul class="pk-list"><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تنظيف داخلي شامل حتى 200 م²</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>كنب حتى 18 شخصاً</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>سجاد أو موكيت حتى 25 م²</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>4 ستائر متوسطة</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تنظيف وتعقيم خزان أرضي وخزان علوي</span></li><li><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="11" fill="#0E7C82"/><path d="M7 12.5l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تنظيف الحوش</span></li></ul>
     <p class="pk-note">السعر النهائي بعد المعاينة وتحديد سعات الخزانات. لا تشمل نظافة ما بعد التشطيب.</p>
-    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%81%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> احجز هذي الباقة</a>
+    <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%81%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> اطلب تقييمًا</a>
   </div>
 </article>
     </div>
+    <p class="pk-sub" data-tab="home,new">فيلا جديدة لم تُسكن؟ اختر «فلتك جاهزة للسكن بعد التشطيب». فيلا مسكونة وتستعد لمناسبة؟ اختر «الفلة المتكاملة».</p>
   </div>
 </section>
 
 <!-- ============ PEST CONTROL ============ -->
-<section class="bg-soft">
+<section class="bg-soft" id="pkg-pest" data-pkg="pest" data-tab="extra" data-name="رش ومكافحة الحشرات">
   <div class="container">
     <div class="pk-pest reveal">
       <div class="pk-pest-media"><img src="images/pk-pest.webp" alt="رش ومكافحة الحشرات في الرياض - OPERON CLEAN" loading="lazy" width="640" height="699"></div>
@@ -968,8 +987,12 @@ snaptr('track', 'PAGE_VIEW');
         <h2>رش ومكافحة الحشرات</h2>
         <p>رش داخل المنزل (دورات المياه والمطابخ)، ورش الحدائق، ورش الشاليهات والاستراحات. نكافح الذباب والبعوض والصراصير والنمل بمواد آمنة على الأسرة والحيوانات الأليفة.</p>
         <table class="pk-table"><tbody><tr><td>شقة</td><td><b>249</b> ريال</td></tr><tr><td>دور</td><td><b>339</b> ريال</td></tr><tr><td>فيلا أقل من 300 م²</td><td><b>379</b> ريال</td></tr><tr><td>فيلا من 300 إلى 350 م²</td><td><b>399</b> ريال</td></tr><tr><td>فيلا من 350 إلى 400 م²</td><td><b>459</b> ريال</td></tr><tr><td>فيلا من 400 إلى 500 م²</td><td><b>549</b> ريال</td></tr></tbody></table>
-        <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B1%D8%B4%20%D9%88%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B4%D8%B1%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> اطلب رش الحشرات</a>
+        <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B1%D8%B4%20%D9%88%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B4%D8%B1%D8%A7%D8%AA." target="_blank" rel="noopener" class="btn btn-whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg> اطلب رش الحشرات</a>
       </div>
+    </div>
+      <div class="pk-more" data-tab="extra">
+      <h3>خدمات ثانية</h3>
+      <div class="pk-more-links"><a href="tandheef-mukayyifat-alriyad.html">تنظيف المكيفات</a><a href="tandheef-wajehat-alriyad.html">تنظيف الواجهات</a><a href="tandheef-satair-alriyad.html">تنظيف الستائر</a><a href="tandheef-shaliyat-alriyad.html">الشاليهات والاستراحات</a></div>
     </div>
   </div>
 </section>
@@ -981,7 +1004,7 @@ snaptr('track', 'PAGE_VIEW');
       <h2>ما لقيت اللي يناسبك؟</h2>
       <p>راسلنا على الواتساب واكتب تفاصيل بيتك والحي، ونرد عليك بالباقة والسعر المناسب.</p>
       <div class="hero-actions">
-        <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-whatsapp" style="background:#fff;color:var(--primary);">
+        <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D9%84%D9%8A." target="_blank" rel="noopener" class="btn btn-whatsapp" style="background:#fff;color:var(--primary);">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg>
           احجز عبر الواتساب
         </a>
@@ -1019,7 +1042,7 @@ snaptr('track', 'PAGE_VIEW');
           <li><a href="tandheef-mukayyifat-alriyad.html">تنظيف مكيفات في الرياض</a></li>
           <li><a href="tandheef-sajad-kanab-alriyad.html">تنظيف سجاد وكنب في الرياض</a></li>
           <li><a href="tandheef-filal-shuqaq-alriyad.html">تنظيف فلل وشقق في الرياض</a></li>
-          <li><a href="packages.html">تنظيف خزانات المياه في الرياض</a></li>
+          <li><a href="tandheef-khazanat-alriyad.html">تنظيف خزانات المياه في الرياض</a></li>
           <li><a href="tandheef-sharikat-munshaat-alriyad.html">تنظيف الشركات والمنشآت في الرياض</a></li>
           <li><a href="tandheef-masajed-alriyad.html">تنظيف المساجد في الرياض</a></li>
           <li><a href="tandheef-baad-alhareeq-alriyad.html">تنظيف بعد الحريق في الرياض</a></li>
@@ -1048,13 +1071,13 @@ snaptr('track', 'PAGE_VIEW');
 </footer>
 
 <!-- ============ FLOATING WHATSAPP ============ -->
-<a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A7%D8%AA" target="_blank" rel="noopener" class="wa-float" aria-label="تواصل معنا عبر واتساب">
+<a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D9%84%D9%8A." target="_blank" rel="noopener" class="wa-float" aria-label="تواصل معنا عبر واتساب">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.43 15.1L2 22l5-1.58A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.3 14.95l-.3-.18-2.96.93.96-2.88-.2-.31A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15 0 1.26.92 2.48 1.05 2.65.13.17 1.8 2.87 4.45 3.9 2.2.87 2.65.7 3.13.65.48-.04 1.55-.63 1.77-1.24.22-.6.22-1.13.15-1.24-.06-.1-.24-.17-.5-.3-.27-.13-1.55-.77-1.8-.86-.24-.09-.42-.13-.6.13-.17.26-.68.86-.83 1.04-.15.17-.3.2-.57.07-.26-.13-1.1-.4-2.1-1.3-.77-.69-1.3-1.55-1.45-1.8-.15-.26-.02-.4.11-.53.12-.12.26-.3.4-.46.13-.15.17-.26.26-.44.09-.17.04-.33-.02-.46-.07-.13-.6-1.43-.82-1.96-.21-.5-.43-.44-.6-.45h-.5Z"/></svg>
 </a>
 
 <!-- ============ STICKY MOBILE BAR ============ -->
 <div class="sticky-bar" role="navigation" aria-label="أزرار تواصل سريعة">
-  <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-whatsapp">
+  <a href="https://wa.me/966533361678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D9%84%D9%8A." target="_blank" rel="noopener" class="btn btn-whatsapp">
     <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.6 6.32A8.86 8.86 0 0 0 3.05 16.9L2 21l4.2-1.1a8.87 8.87 0 0 0 4.25 1.08h0A8.86 8.86 0 0 0 17.6 6.32Z"/></svg>
     واتساب
   </a>
@@ -1264,6 +1287,106 @@ snaptr('track', 'PAGE_VIEW');
   // ============================================================
   // END GOOGLE ADS CONVERSION TRACKING
   // ============================================================
+})();
+</script>
+
+
+<!-- PACKAGES: tabs, direct links, WhatsApp message with order code, events -->
+<script>
+(function(){
+  try{
+    document.documentElement.classList.add('pk-js');
+    var WA='https://wa.me/966533361678?text=';
+    var q=new URLSearchParams(location.search);
+    var us=(q.get('utm_source')||'').toLowerCase(), src=null;
+    if(us){
+      if(/google|gads|adwords/.test(us)) src='G';
+      else if(/tiktok|^tt$/.test(us)) src='T';
+      else if(/snap/.test(us)) src='S';
+      else if(/meta|facebook|instagram|^fb$|^ig$/.test(us)) src='F';
+      else if(/map|gmb|business/.test(us)) src='M';
+    } else if(q.get('gclid')||q.get('gbraid')||q.get('wbraid')) src='G';
+    else if(q.get('ttclid')) src='T';
+    else if(q.get('ScCid')||q.get('sccid')) src='S';
+    else if(q.get('fbclid')) src='F';
+    try{ if(src) sessionStorage.setItem('pk_src',src); src=sessionStorage.getItem('pk_src')||'D'; }catch(e){ src=src||'D'; }
+
+    function ev(name,params){ try{ if(typeof gtag==='function') gtag('event',name,params||{}); }catch(e){} }
+    function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
+    function placement(a){
+      if(a.closest('.pk-card')) return 'card';
+      if(a.closest('.pk-pest')) return 'pest';
+      if(a.classList.contains('wa-float')) return 'float';
+      if(a.closest('.sticky-bar')) return 'sticky';
+      if(a.closest('.cta-band')) return 'cta';
+      if(a.closest('.svc-hero')) return 'hero';
+      if(a.closest('header')) return 'header';
+      return 'page';
+    }
+    function message(el){
+      var id=el?el.getAttribute('data-pkg'):null;
+      if(!el||!id) return 'السلام عليكم، أبغى أعرف الباقة المناسبة لي.\nنوع المكان: \nالحي: \n(رمز الطلب: general-'+src+')';
+      var name=el.getAttribute('data-name');
+      if(id==='pest') return 'السلام عليكم، أبغى '+name+'.\nنوع المكان: \nالمساحة التقريبية: \nالحي: \n(رمز الطلب: pest-'+src+')';
+      var price=el.getAttribute('data-price'), from=el.getAttribute('data-from')==='1';
+      var t='السلام عليكم، أبغى باقة '+name+(from?' (تبدأ من '+fmt(price)+' ريال).':' بـ'+fmt(price)+' ريال.');
+      if(from) t+='\nالمساحة التقريبية: ';
+      return t+'\nالحي: \nاليوم المناسب: \n(رمز الطلب: '+id+'-'+src+')';
+    }
+    document.querySelectorAll('a[href^="https://wa.me"]').forEach(function(a){
+      var holder=a.closest('[data-pkg]');
+      a.setAttribute('href',WA+encodeURIComponent(message(holder)));
+      a.addEventListener('click',function(){
+        var pid=holder?holder.getAttribute('data-pkg'):'none';
+        var pl=placement(a);
+        ev('whatsapp_click',{package_id:pid,placement:pl,src:src});
+        if(holder&&holder.getAttribute('data-price')) ev('select_package',{package_id:pid,price:Number(holder.getAttribute('data-price'))});
+      });
+    });
+    document.querySelectorAll('a[href^="tel:"]').forEach(function(a){
+      a.addEventListener('click',function(){ ev('call_click',{package_id:'none',placement:placement(a)}); });
+    });
+
+    // tabs
+    var tabBtns=document.querySelectorAll('.pk-tab');
+    function showTab(name,silent){
+      tabBtns.forEach(function(b){ b.setAttribute('aria-selected', b.getAttribute('data-go')===name?'true':'false'); });
+      document.querySelectorAll('[data-tab]').forEach(function(el){
+        var list=el.getAttribute('data-tab').split(',');
+        if(list.indexOf(name)>-1) el.removeAttribute('hidden'); else el.setAttribute('hidden','');
+      });
+      if(!silent) ev('tab_switch',{tab:name});
+    }
+    tabBtns.forEach(function(b){ b.addEventListener('click',function(){ showTab(b.getAttribute('data-go')); }); });
+    showTab('home',true);
+
+    // direct link: ?pkg=majlis  or  #pkg-majlis
+    var want=q.get('pkg')||(location.hash.indexOf('#pkg-')===0?location.hash.slice(5):'');
+    if(want){
+      var target=document.getElementById('pkg-'+want);
+      if(target){
+        showTab((target.getAttribute('data-tab')||'home').split(',')[0],true);
+        setTimeout(function(){
+          target.scrollIntoView({behavior:'smooth',block:'center'});
+          target.classList.add('pk-hl');
+          setTimeout(function(){ target.classList.remove('pk-hl'); },2000);
+        },250);
+      }
+    }
+
+    // view_packages + scroll depth
+    var sec=document.querySelector('.pk-grid');
+    if(sec&&'IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ ev('view_packages',{page:'packages'}); io.disconnect(); } }); },{threshold:.2});
+      io.observe(sec);
+    }
+    var sent={};
+    window.addEventListener('scroll',function(){
+      var h=document.documentElement.scrollHeight-window.innerHeight; if(h<=0) return;
+      var p=window.scrollY/h*100;
+      [50,90].forEach(function(m){ if(p>=m&&!sent[m]){ sent[m]=1; ev('scroll_depth',{percent:m}); } });
+    },{passive:true});
+  }catch(e){}
 })();
 </script>
 
