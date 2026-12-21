@@ -1323,15 +1323,15 @@ snaptr('track', 'PAGE_VIEW');
       if(a.closest('header')) return 'header';
       return 'page';
     }
+    var SRC_AR={G:'قوقل',T:'تيك توك',S:'سناب',F:'ميتا',M:'خرائط قوقل',D:'مباشر'};
     function message(el){
       var id=el?el.getAttribute('data-pkg'):null;
-      if(!el||!id) return 'السلام عليكم، أبغى أعرف الباقة المناسبة لي.\nنوع المكان: \nالحي: \n(رمز الطلب: general-'+src+')';
+      var tail='';
+      if(!el||!id) return 'السلام عليكم، حاب أعرف الباقة المناسبة لي'+tail;
       var name=el.getAttribute('data-name');
-      if(id==='pest') return 'السلام عليكم، أبغى '+name+'.\nنوع المكان: \nالمساحة التقريبية: \nالحي: \n(رمز الطلب: pest-'+src+')';
+      if(id==='pest') return 'السلام عليكم، حاب أستفسر عن '+name+tail;
       var price=el.getAttribute('data-price'), from=el.getAttribute('data-from')==='1';
-      var t='السلام عليكم، أبغى باقة '+name+(from?' (تبدأ من '+fmt(price)+' ريال).':' بـ'+fmt(price)+' ريال.');
-      if(from) t+='\nالمساحة التقريبية: ';
-      return t+'\nالحي: \nاليوم المناسب: \n(رمز الطلب: '+id+'-'+src+')';
+      return 'السلام عليكم، حاب أحجز باقة '+name+(from?' (تبدأ من '+fmt(price)+' ريال)':' ('+fmt(price)+' ريال)')+tail;
     }
     document.querySelectorAll('a[href^="https://wa.me"]').forEach(function(a){
       var holder=a.closest('[data-pkg]');
