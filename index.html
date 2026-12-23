@@ -781,6 +781,24 @@
     nav.main-nav li.svc-mobile{display:block;}
     nav.main-nav{max-height:80vh;overflow-y:auto;}
   }
+
+  /* home packages strip */
+  .hp-wrap{padding:56px 0 96px;}
+  .hp-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px;}
+  .hp-head h2{font-size:clamp(24px,3.4vw,34px);color:var(--navy);margin:6px 0 0;}
+  .hp-all{font-weight:700;color:var(--secondary);text-decoration:none;white-space:nowrap;}
+  .hp-all:hover{text-decoration:underline;}
+  .hp-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;-webkit-overflow-scrolling:touch;}
+  .hp-card{flex:0 0 232px;scroll-snap-align:start;background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow-soft);overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;}
+  .hp-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(11,42,74,.18);}
+  .hp-img{height:130px;background:linear-gradient(135deg,var(--navy),#123b6b);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:22px;}
+  .hp-img img{width:100%;height:100%;object-fit:cover;display:block;}
+  .hp-body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px;}
+  .hp-body h3{font-size:17px;line-height:1.5;margin:0;color:var(--navy);}
+  .hp-price{color:var(--secondary);font-weight:800;font-size:20px;}
+  .hp-price small{font-size:13px;font-weight:600;color:#5b6b7b;margin-inline-start:4px;}
+  .hp-cta{margin-top:2px;font-weight:700;color:var(--navy);font-size:14px;}
+  @media(min-width:1100px){.hp-card{flex:1 1 0;min-width:0;}}
 </style>
 <!-- TikTok Pixel Code Start -->
 <script>
@@ -866,6 +884,42 @@ snaptr('track', 'PAGE_VIEW');
   <div class="hero-scroll-cue" aria-hidden="true">
     <span>مرر للأسفل</span>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<!-- ============ HOME PACKAGES ============ -->
+<section id="home-packages" class="hp-wrap">
+  <div class="container">
+    <div class="hp-head">
+      <div><span class="section-eyebrow">باقات جاهزة</span><h2>باقاتنا بأسعار واضحة</h2></div>
+      <a class="hp-all" href="packages.html">كل الباقات ←</a>
+    </div>
+    <div class="hp-row">
+      <a class="hp-card" href="packages.html?pkg=tanks">
+        <div class="hp-img"><img src="images/tank.webp" alt="تنظيف الخزانات - OPERON CLEAN الرياض" loading="lazy" width="464" height="260"></div>
+        <div class="hp-body"><h3>تنظيف الخزانات</h3><div class="hp-price"><b>620</b> <small>ريال</small></div><span class="hp-cta">شوف التفاصيل ←</span></div>
+      </a>
+      <a class="hp-card" href="packages.html?pkg=salah">
+        <div class="hp-img"><img src="images/pk-salah.webp" alt="صالتك جاهزة - OPERON CLEAN الرياض" loading="lazy" width="464" height="260"></div>
+        <div class="hp-body"><h3>صالتك جاهزة</h3><div class="hp-price"><b>369</b> <small>ريال</small></div><span class="hp-cta">شوف التفاصيل ←</span></div>
+      </a>
+      <a class="hp-card" href="packages.html?pkg=majlis">
+        <div class="hp-img"><img src="images/pk-majlis.webp" alt="مجلس جاهز للضيوف - OPERON CLEAN الرياض" loading="lazy" width="464" height="260"></div>
+        <div class="hp-body"><h3>مجلس جاهز للضيوف</h3><div class="hp-price"><b>489</b> <small>ريال</small></div><span class="hp-cta">شوف التفاصيل ←</span></div>
+      </a>
+      <a class="hp-card" href="packages.html?pkg=kitchen">
+        <div class="hp-img"><img src="images/pk-kitchen.webp" alt="مطبخ وسفرة رمضان جاهزين - OPERON CLEAN الرياض" loading="lazy" width="464" height="260"></div>
+        <div class="hp-body"><h3>مطبخ وسفرة رمضان جاهزين</h3><div class="hp-price"><b>529</b> <small>ريال</small></div><span class="hp-cta">شوف التفاصيل ←</span></div>
+      </a>
+      <a class="hp-card" href="packages.html?pkg=apt-finish">
+        <div class="hp-img"><img src="images/pk-apartment.webp" alt="شقتك جاهزة للسكن بعد التشطيب - OPERON CLEAN الرياض" loading="lazy" width="464" height="260"></div>
+        <div class="hp-body"><h3>شقتك جاهزة للسكن بعد التشطيب</h3><div class="hp-price">يبدأ من <b>899</b> <small>ريال</small></div><span class="hp-cta">شوف التفاصيل ←</span></div>
+      </a>
+      <a class="hp-card" href="packages.html?pkg=pest">
+        <div class="hp-img"><img src="images/pk-pest.webp" alt="رش ومكافحة الحشرات - OPERON CLEAN الرياض" loading="lazy" width="464" height="260"></div>
+        <div class="hp-body"><h3>رش ومكافحة الحشرات</h3><div class="hp-price">يبدأ من <b>249</b> <small>ريال</small></div><span class="hp-cta">شوف التفاصيل ←</span></div>
+      </a>
+    </div>
   </div>
 </section>
 
